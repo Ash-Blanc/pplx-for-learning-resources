@@ -5,9 +5,9 @@
   "description": "Evidence-backed learning briefs for the OpenAI Build Week Education track",
   "type": "module",
   "scripts": {
-    "build:css": "bunx @tailwindcss/cli -i ./src/input.css -o ./public/tailwind.css --minify",
-    "start": "bun run build:css && bun server.js",
-    "dev": "bun run build:css && bun --watch server.js"
+    "build:css": "node init && bunx @tailwindcss/cli -i ./src/input.css -o ./public/tailwind.css --minify",
+    "start": "node init && bun run build:css && bun server.js",
+    "dev": "node init && bun run build:css && bun --watch server.js"
   },
   "engines": {
     "node": ">=20"
